@@ -78,7 +78,7 @@ const Hero: React.FC = () => (
         <div className="absolute -inset-4 bg-yellow-400/10 blur-3xl rounded-full"></div>
         <div className="relative bg-slate-900 border border-slate-800 rounded-3xl p-4 shadow-2xl">
           <img
-            src="../assets/agendamento confirmado.png"
+            src="../public/assets/agendamento confirmado.png"
             alt="Profissional atendendo"
             className="rounded-2xl w-full h-auto object-cover opacity-80"
           />
@@ -160,7 +160,7 @@ const ProblemSection: React.FC = () => (
         </div>
         <div className="lg:w-1/2 relative">
           <img
-            src="../assets/pessoa estressadacom agenda.png"
+            src="../public/assets/pessoa estress.png"
             alt="Caos na agenda"
             className="rounded-2xl shadow-lg border-4 border-slate-800"
           />
@@ -179,7 +179,7 @@ const SolutionSection: React.FC = () => (
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div className="order-2 lg:order-1 relative">
           <img
-            src="../assets/agenda organizada.png"
+            src="../public/assets/agenda organizada.png"
             alt="Dashboard do Agendify"
             className="rounded-3xl shadow-2xl border border-slate-800"
           />
